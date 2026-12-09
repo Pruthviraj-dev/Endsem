@@ -1,0 +1,11 @@
+==================================================
+           UDP EXPERIMENT TEST FILE
+==================================================
+This is a standard text file payload used to verify 
+the success of Experiment 13 for the Computer 
+Networks Laboratory assignment.
+
+If this text reads clearly on the server side 
+without any truncated characters or trailing garbage, 
+the text stream implementation is functioning perfectly!
+==================================================
